@@ -71,7 +71,7 @@ C=$(seq -s, -f 'atlas:%g' 0 94)
 ```
 
 **Wall clock.** The laptop idle-slept and ran under swap pressure during both sweeps, so identical
-runs took 12 s or about 1,000 s (see *A sweep that stops producing rows may be asleep* in
+runs took 12 s or about 1,000 s (see *A long sweep stalls when the laptop sleeps* in
 `docs/agents/instrument-runtimes.md`). The long figures are sleep, not work. The CPU-realistic
 figures are from the runs that were not interrupted:
 
